@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pl">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Biuro turystyczne</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <nav>
+        <ul>
+            <li><a href="wczasy.html">Wczasy</a></li>
+            <li><a href="wycieczki.html">Wycieczki</a></li>
+            <li><a href="allinclusive.html">All inclusive</a></li>
+        </ul>
+    </nav>
+    <main>
+        <aside>
+            <h3>Twój cel wyprawy</h3>
+            <form action="index.php" method="POST">
+                <label>
+                    Miejsce wycieczki:<br>
+                    <select name="miejsceWycieczki">
+                       <option>Warszawa</option>
+                       <option>Poznań</option>
+                    </select>
+                </label>
+                <br>
+                <label>
+                    Ile dorosłych?<br>
+                    <input type="number" name="ileDoroslych">
+                </label>
+                <br>
+                <label>
+                    Ile dzieci?<br>
+                    <input type="number" name="ileDzieci">
+                </label>
+                <br>
+                <label>
+                    Termin<br>
+                    <input type="date" name="termin">
+                </label>
+                <br>
+                <button name="submit">Symulacja ceny</button>
+            </form>
+            <h4>Koszt wycieczki</h4>
+           
+        </aside>
+        <section>
+            <h3>Wyczieczki</h3>
+           
+        </section>
+    </main>
+    <footer>
+        <p>Autor: Igor Czuryło</p>
+    </footer>
+</body>
+
+</html>
